@@ -17,7 +17,7 @@
     <link rel="icon" href="../images/logo.png">
 </head>
 <body>
-    <nav class="navbar navbar-expand-md navbar-dark navbar-custom navbar-solid fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom navbar-solid fixed-top">
         <a class="navbar-brand logo-container" href="../">
             <img src="../images/logo.png" alt="Collective View" class="navbar-logo">
             <span class="navbar-logo-text">

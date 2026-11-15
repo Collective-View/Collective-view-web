@@ -28,7 +28,7 @@
         </div>
     </div>
 
-    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
         <a class="navbar-brand logo-container" href="#header">
             <img src="images/logo.png" alt="Collective View" class="navbar-logo">
             <span class="navbar-logo-text">
@@ -198,7 +198,7 @@
                         <div class="testimonial-text" data-aos="fade-up" data-aos-delay="300">"Cuando se acumulan grandes cantidades cerca de la playa, impiden el paso de la luz hacia el fondo marino, lo que afecta a la flora y fauna de las costas. Además, su descomposición desprende ácido sulfhídrico (de olor penetrante y riesgoso para la salud), entre otras problemáticas. Como es de suponerse, hay un efecto directo en la industria turística de la región, con pérdidas económicas y de empleos."</div>
                     </div>
                 </div>
-                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                <div class="col-lg-6 mt-4 mt-lg-0" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
                     <img class="img-fluid rounded shadow" src="images/IMG_3270.JPG" alt="Sargazo en el Caribe">
                 </div>
             </div>
@@ -208,8 +208,9 @@
     <div class="cards-1">
         <div class="container">
             <div class="row">
-                <div class="col-lg-4">
-                    <div class="card" data-aos="zoom-in" data-aos-delay="100">
+
+                <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="card">
                         <center><span class="fa-stack"><span class="hexagon"></span><i class="fas fa-camera fa-stack-1x"></i></span></center>
                         <div class="card-body">
                             <center><h4 class="card-title">Ciencia Ciudadana</h4></center>
@@ -217,8 +218,9 @@
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4">
-                    <div class="card" data-aos="zoom-in" data-aos-delay="300">
+
+                <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="card">
                         <center><span class="fa-stack"><span class="hexagon"></span><i class="fas fa-chart-line fa-stack-1x"></i></span></center>
                         <div class="card-body">
                             <center><h4 class="card-title">Análisis Computacional</h4></center>
@@ -226,6 +228,7 @@
                         </div>
                     </div>
                 </div>
+
                 <div class="col-lg-4" data-aos="zoom-in" data-aos-delay="500">
                     <div class="card">
                         <center><span class="fa-stack"><span class="hexagon"></span><i class="fas fa-map-marker-alt fa-stack-1x"></i></i></span></center>
@@ -235,11 +238,12 @@
                         </div>
                     </div>
                 </div>
+                
             </div>
         </div>
     </div>
 
-    <div class="timeline-container">
+    <div class="timeline-container" style="margin-top: -150px;">
         <div class="container">
             <div class="row">
                 <div class="col-lg-12 text-center" data-aos="fade-up">
@@ -342,7 +346,7 @@
                         <h2>Prueba Collective View Web App</h2>
                         <p class="justify-text">Ya sea como invitado o registrándose, el voluntario puede tomar las fotografías en los días que va a la playa. Este acervo de imágenes sirve para la creación de conjuntos de datos cada vez más robustos, que pueden utilizarse para el entrenamiento de algoritmos.</p>
                         <p class="justify-text">Si quiere saber más y utilizar Collective View, puede acceder a la aplicación web desde tu dispositivo móvil.</p>
-                        <div class="app-buttons" style="margin-top: 30px;" data-aos="fade-up" data-aos-delay="300">
+                        <div class="app-buttons" style="margin-top: 30px; margin-bottom: 30px;" data-aos="fade-up" data-aos-delay="300">
                             <a href="https://collective-view-app.web.app/" target="_blank" class="btn-solid-lg" rel="noopener noreferrer">IR A LA APP WEB</a>
                         </div>
                     </div>

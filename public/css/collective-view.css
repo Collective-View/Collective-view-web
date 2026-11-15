@@ -909,8 +909,6 @@ body{
     box-shadow: 0 8px 20px rgba(0,167,142,0.25);
 }
 
-.carousel-btn:hover{ background: #008f79; transform: translateY(-2px); }
-
 @media(max-width: 992px){ .carousel-slide{ min-width: 50%; } }
 
 @media(max-width: 768px){
@@ -2156,4 +2154,266 @@ body{
     border-radius: 20px;
     box-shadow: 0 15px 40px rgba(0,0,0,0.12);
     object-fit: cover;
+}
+
+
+/* =======================================================
+   MEJORA VISUAL PARA LAS IMÁGENES DEL CARRUSEL EN PANTALLA DE DATOS ABIERTOS
+   ======================================================= */
+
+/* 1. Contenedor de la imagen (le da una forma consistente) */
+.carousel-slide {
+    /* Aseguramos que el padding no rompa el ancho */
+    box-sizing: border-box; 
+}
+
+/* 2. Estilo de la imagen */
+.carousel-slide img {
+    width: 100%;
+    height: 250px; /* Un poco más de altura para que respiren mejor */
+    object-fit: cover; /* Recorta la imagen para llenar el espacio sin deformarse */
+    object-position: center; /* Centra el recorte */
+    border-radius: 16px; /* Bordes redondeados */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Sombra suave */
+    background-color: #f8f9fa; /* Fondo gris claro por si la imagen no carga */
+}
+
+/* 4. Ajuste para pantallas móviles (hacemos las imágenes más altas) */
+@media (max-width: 768px) {
+    .carousel-slide img {
+        height: 220px; /* En celular se ven más grandes */
+    }
+}
+
+/* 5. Botones del carrusel (más modernos y visibles) */
+.carousel-btn {
+    width: 45px;
+    height: 45px;
+    background: #ffffff; /* Fondo blanco para que resalten */
+    color: #14bf98; /* Color verde de tu marca */
+    border: 1px solid rgba(0,0,0,0.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+/* 6. Ajuste para que el contenedor no se desborde */
+.carousel-track-container {
+    overflow: hidden;
+    width: 100%;
+    border-radius: 16px; /* Para que el hover de la imagen no se salga */
+    padding: 10px 0; /* Espacio para que la sombra de la imagen respire */
+}
+
+/* Forzar la eliminación del efecto hover en las imágenes del carrusel */
+.dataset-carousel .carousel-slide img:hover,
+.dataset-carousel .carousel-slide:hover img,
+.carousel-slide img:hover,
+.carousel-slide:hover img {
+    transform: none !important;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1) !important; /* Mantiene la sombra normal sin crecer */
+    cursor: default !important; /* Quita la manito de "clickeable" */
+}
+
+
+
+/* =======================================================
+   ALINEACIÓN DE TÍTULOS Y BOTONES RESPONSIVOS
+   ======================================================= */
+
+/* 1. Alinear títulos a la izquierda */
+.dataset-title, 
+.monitoreo-title,
+.dataset-subtitle {
+    text-align: left !important;
+}
+
+/* Opcional: Si quieres que el encabezado completo (icono + texto) 
+   se alinee a la izquierda en móvil, pero centrado en escritorio */
+.dataset-header {
+    text-align: left;
+}
+
+/* 2. Ajustar los botones en pantallas grandes (Escritorio) */
+.dataset-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Separación entre botones */
+    margin-top: 25px;
+}
+
+.dataset-buttons .btn-solid-reg,
+.dataset-buttons .btn-outline-reg {
+    margin: 0; /* Quitamos márgenes extra para que el gap los controle */
+}
+
+/* 3. Ajustar los botones en pantallas pequeñas (Móviles) */
+@media (max-width: 768px) {
+    .dataset-buttons {
+        flex-direction: column; /* Apila los botones uno debajo del otro */
+        width: 100%;
+        gap: 12px;
+    }
+
+    .dataset-buttons .btn-solid-reg,
+    .dataset-buttons .btn-outline-reg {
+        width: 100%; /* Ocupan todo el ancho */
+        text-align: center;
+        padding: 12px 20px !important; /* Reducimos un poco el padding para que no se vean toscos */
+        font-size: 0.85rem !important; /* Letra un poco más pequeña */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Ajustar también el botón de "Ver detalles" si es necesario */
+    .dataset-buttons button.btn-outline-reg {
+        width: 100%;
+    }
+    
+    /* Si el título tiene el icono al lado, en móvil se ve mejor apilado o alineado a la izquierda */
+    .dataset-header {
+        flex-direction: row; /* Mantiene el icono a la izquierda */
+        align-items: flex-start;
+    }
+    
+    .dataset-icon {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 1.2rem;
+        margin-right: 15px;
+        margin-bottom: 0;
+    }
+}
+
+
+
+/* =======================================================
+   AJUSTES PARA LA PÁGINA DE MONITOREO
+   ======================================================= */
+
+/* 1. Alinear todos los títulos a la izquierda */
+.monitoreo-page h1, 
+.monitoreo-page h2, 
+.monitoreo-page h3, 
+.monitoreo-page h4, 
+.monitoreo-page h5,
+.monitoreo-page .monitoreo-title,
+.dataset-header {
+    text-align: left !important;
+}
+
+/* 2. Clase para bloques de texto: los mantiene legibles (no se estiran al 100%) */
+.texto-lectura {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 40px;
+}
+
+/* 3. Estilo para los subtítulos con iconos (los h5 verdes) */
+.monitoreo-page h5 {
+    color: #0f172a !important;
+    font-weight: 700 !important;
+    margin-top: 40px !important;
+    margin-bottom: 15px !important;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(0, 167, 142, 0.15); /* Línea sutil debajo del título */
+    display: flex;
+    align-items: center;
+}
+
+/* 4. Mejorar la presentación de las imágenes para que respiren */
+.objetivo-imagen {
+    margin-bottom: 40px;
+    background: #f8fbfc;
+    padding: 15px;
+    border-radius: 16px;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.objetivo-imagen img,
+.objetivo-imagen video {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    max-width: 100%;
+}
+
+/* 5. Hacer que las listas se vean más ordenadas */
+.monitoreo-page .dataset-list {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #f8fbfc;
+    padding: 30px 40px;
+    border-radius: 16px;
+    list-style: none; /* Quitamos los puntos por defecto */
+}
+
+.monitoreo-page .dataset-list li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* Punto en lugar de check */
+.monitoreo-page .dataset-list li::before {
+    content: '\2022'; /* Código del punto bullet */
+    font-family: inherit; /* Usa la fuente normal, no FontAwesome */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0; /* Ajusta si es necesario */
+    color: #00a78e; /* Verde */
+    font-size: 1.5rem; /* Hacemos el punto más grande */
+    line-height: 1.5rem;
+}
+
+/* 6. Ajustes para el recuadro del objetivo general */
+.spectral-box {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    background: linear-gradient(135deg, #f8fbfd, #eef6f7);
+    border: 1px solid rgba(0, 167, 142, 0.1);
+    padding: 40px;
+}
+
+
+/* Ajuste para quitar el espacio extra arriba del Objetivo General */
+#objetivo-general {
+    margin-top: 20px !important; /* Reduce el espacio superior */
+}
+
+#objetivo-general h5 {
+    margin-top: 0 !important; /* Asegura que el título no empuje hacia abajo */
+}
+
+/* Ajuste simple de letra para pantallas pequeñas */
+@media (max-width: 991px) {
+    .monitoreo-contenido .dataset-header h3.monitoreo-title {
+        font-size: 1.1rem !important; /* Letra más pequeña */
+        line-height: 1.4 !important; /* Un poco más de espacio entre líneas */
+    }
+
+    .monitoreo-contenido .dataset-header .dataset-subtitle {
+        font-size: 0.85rem !important;
+    }
+}
+
+/* Forzar el tamaño y evitar que el texto se amontone */
+@media (max-width: 991px) {
+    .monitoreo-contenido .dataset-header h3,
+    .monitoreo-contenido .dataset-header h3.monitoreo-title,
+    #dataset-title-monitoreo {
+        font-size: 1.2rem !important;
+        line-height: 1.3 !important;
+        word-break: break-word !important;
+    }
 }

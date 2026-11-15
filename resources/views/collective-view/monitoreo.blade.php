@@ -21,7 +21,7 @@
 </head>
 <body data-spy="scroll" data-target=".fixed-top">
 
-    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
         <a class="navbar-brand logo-container" href="../">
             <img src="../images/logo.png" alt="Collective View" class="navbar-logo">
             <span class="navbar-logo-text">
@@ -150,7 +150,7 @@
     <div class="container">
 
         <div class="row justify-content-center">
-            <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+            <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
                 <article class="dataset-card" aria-labelledby="dataset-title-monitoreo">
 
                     <div class="dataset-header">
@@ -171,7 +171,7 @@
                             class="img-fluid">
                     </div>
 
-                    <div id="descripcion" aria-label="Descripción del proyecto">
+                    <div id="descripcion" aria-label="Descripción del proyecto" class="texto-lectura">
                         <h5 style="margin-top: 30px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-wind" style="color:#00a78e; margin-right:8px;"></i>¿Por qué es importante monitorear la calidad del aire?
                         </h5>
@@ -212,7 +212,7 @@
                     </div>
 
 
-                    <div id="descripcion" aria-label="Conoce nuestro proyecto">
+                    <div id="descripcion" aria-label="Conoce nuestro proyecto" class="texto-lectura">
                         <h5 style="margin-top: 30px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-wind" style="color:#00a78e; margin-right:8px;"></i>Conoce nuestro proyecto
                         </h5>
@@ -231,7 +231,7 @@
                         </video>
                     </div>
 
-                    <div id="descripcion" aria-label="CIENCIA Y TECNOLOGIA PARA COMPRENDER DATOS DE NUESTRO ENTORNO">
+                    <div id="descripcion" aria-label="CIENCIA Y TECNOLOGIA PARA COMPRENDER DATOS DE NUESTRO ENTORNO" class="texto-lectura">
                         <h5 style="margin-top: 30px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-wind" style="color:#00a78e; margin-right:8px;"></i>Ciencia, tecnología y datos para comprender nuestro entorno
                         </h5>
@@ -259,14 +259,14 @@
                     <h5 style="margin-top: 40px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             ¿Qué buscamos lograr?
                         </h5>
-                    <div class="spectral-box" id="objetivo-general" aria-labelledby="objetivo-general-heading" style="margin-top: 30px;">
+                    <div class="spectral-box" id="objetivo-general" aria-labelledby="objetivo-general-heading">
                         <h5 id="objetivo-general-heading"><i class="fas fa-bullseye" style="color:#00a78e; margin-right:8px;"></i>Objetivo general</h5>
                         <p class="justify-text">
                             Desarrollar, implementar y evaluar una plataforma integral de monitoreo ambiental que permita registrar y analizar variables atmosféricas y visuales asociadas a la descomposición del sargazo en las playas de Quintana Roo. Mediante la integración de sensores ambientales, imágenes y herramientas de análisis de datos, buscamos comprender la relación entre la acumulación de biomasa, las condiciones atmosféricas y la presencia de gases potencialmente nocivos, estableciendo las bases científicas y tecnológicas para el desarrollo de un sistema de alerta sanitaria temprana.
                         </p>
                     </div>
 
-                    <div id="lineas-trabajo" aria-labelledby="lineas-trabajo-heading">
+                    <div id="lineas-trabajo" aria-labelledby="lineas-trabajo-heading" class="texto-lectura">
                         <h5 id="lineas-trabajo-heading" style="margin-top: 40px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-tasks" style="color:#00a78e; margin-right:8px;"></i>Líneas de trabajo
                         </h5>
@@ -295,7 +295,7 @@
                         </ul>
                     </div>
 
-                    <div id="Proyecto en desarrollo" aria-label="Proyecto en desarrollo" style="margin-top: 30px;">
+                    <div id="Proyecto en desarrollo" aria-label="Proyecto en desarrollo" style="margin-top: 30px;" class="texto-lectura">
                         <h5 style="margin-top: 40px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-search" style="color:#00a78e; margin-right:8px;"></i>Un proyecto de investigación en desarrollo
                         </h5>
@@ -310,7 +310,7 @@
                         </p>
                     </div>
 
-                    <div id="ciencia-abierta" aria-label="Ciencia abierta" style="margin-top: 30px;">
+                    <div id="ciencia-abierta" aria-label="Ciencia abierta" style="margin-top: 30px;" class="texto-lectura">
                         <h5 style="margin-top: 40px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-globe" style="color:#00a78e; margin-right:8px;"></i>Ciencia abierta: conocimiento al alcance de todos
                         </h5>
