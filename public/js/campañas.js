@@ -901,7 +901,7 @@ function buildChartOptions(cfg,dark) {
         colors: [cfg.color],
         series: [{ name: cfg.name,data: cfg.data }],
         stroke: { curve: 'smooth',width: 2.5 },
-        markers: { size: 3.5,strokeWidth: 1.5,hover: { size: 6 } },
+        markers: { size: 0,strokeWidth: 0,hover: { size: 4 } },
         grid: {
             borderColor: dark ? '#23334D' : '#EEF4F2',
             strokeDashArray: 4,
