@@ -211,26 +211,6 @@
                             style="max-height: 500px; width: auto; display: block; margin-left: auto; margin-right: auto; object-fit: contain; border-radius: 10px;">
                     </div>
 
-
-                    <div id="descripcion" aria-label="Conoce nuestro proyecto" class="texto-lectura">
-                        <h5 style="margin-top: 30px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
-                            <i class="fas fa-wind" style="color:#00a78e; margin-right:8px;"></i>Conoce nuestro proyecto
-                        </h5>
-                        <p class="dataset-description">
-                            La investigación científica también puede explicarse de manera sencilla y accesible. A través de este video te invitamos a conocer de forma general en qué consiste el proyecto, por qué es importante estudiar las emisiones de gases asociadas a la descomposición del sargazo y cómo la tecnología puede ayudarnos a comprender mejor este fenómeno.
-                        </p>
-                    </div>
-
-                    <div class="objetivo-imagen text-center" data-aos="fade-up" style="margin-top: 30px;">
-                        <video
-                            class="img-fluid"
-                            style="width: 100%; height: 100%; object-fit: cover;"
-                            poster="../images/poster.png"
-                            controls>
-                            <source src="../media/COLLECTIVE_VIEW.mp4" type="video/mp4">
-                        </video>
-                    </div>
-
                     <div id="descripcion" aria-label="CIENCIA Y TECNOLOGIA PARA COMPRENDER DATOS DE NUESTRO ENTORNO" class="texto-lectura">
                         <h5 style="margin-top: 30px; margin-bottom: 15px; font-weight: 700; color: #0f172a;">
                             <i class="fas fa-wind" style="color:#00a78e; margin-right:8px;"></i>Ciencia, tecnología y datos para comprender nuestro entorno

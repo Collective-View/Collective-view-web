@@ -357,26 +357,6 @@
                                 'institucion' => 'Universidad Tecnologica de Chetumal',
                                 'proyecto' => 'Rediseño y estandarización de la pagina de Collective View',
                             ],
-                            [
-                                'nombre' => 'Areli Neftali Martínez López',
-                                'institucion' => 'Universidad Politécnica de Bacalar',
-                                'proyecto' => 'Creación de material audiovisual para la promoción del proyecto "Sistema integral de alerta sanitaria ante emisiones de gases por descomposición de sargazo"',
-                            ],
-                            [
-                                'nombre' => 'Jorge Jesús Caraveo Jimenez',
-                                'institucion' => 'Universidad Politécnica de Bacalar',
-                                'proyecto' => 'Creación de material audiovisual para la promoción del proyecto "Sistema integral de alerta sanitaria ante emisiones de gases por descomposición de sargazo"',
-                            ],
-                            [
-                                'nombre' => 'Glendi Onaydi Ruiz Carrera',
-                                'institucion' => 'Universidad Politécnica de Bacalar',
-                                'proyecto' => 'Creación de material audiovisual para la promoción del proyecto "Sistema integral de alerta sanitaria ante emisiones de gases por descomposición de sargazo"',
-                            ],
-                            [
-                                'nombre' => 'Alexis Calderon Pineda',
-                                'institucion' => 'Universidad Politécnica de Bacalar',
-                                'proyecto' => 'Creación de material audiovisual para la promoción del proyecto "Sistema integral de alerta sanitaria ante emisiones de gases por descomposición de sargazo"',
-                            ],
                         ],
                         '2025' => [
                             [
